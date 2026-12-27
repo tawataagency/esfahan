@@ -1,0 +1,8 @@
+{
+  "name": "نمایندگی بلور و شیشه اصفهان",
+  "description": "پیش‌نمایش فروشگاه اینترنتی نمایندگی بلور و شیشه اصفهان— عرضه و فروش انواع محصولات بلور و شیشه،",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

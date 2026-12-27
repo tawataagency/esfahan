@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4F9FC"/>
+      <stop offset="100%" stop-color="#E7F1F6"/>
+    </linearGradient>
+    <linearGradient id="glassPlate" x1="80" y1="150" x2="320" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="45%" stop-color="#D7E8F1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#A8C7D8" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="glassPedestal" x1="165" y1="205" x2="235" y2="305" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF6FA"/>
+      <stop offset="50%" stop-color="#BDD7E5"/>
+      <stop offset="100%" stop-color="#E3EFF5"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#232842" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#232842" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <ellipse cx="200" cy="316" rx="95" ry="18" fill="url(#shadow)"/>
+  <!-- Pedestal base -->
+  <ellipse cx="200" cy="306" rx="68" ry="16" fill="#C4DBE8" stroke="#6E8FA4" stroke-width="1.4"/>
+  <ellipse cx="200" cy="303" rx="62" ry="13" fill="#EFF7FB" stroke="#8EABC0" stroke-width="1"/>
+  <!-- Stem -->
+  <path d="M182 222 C182 246 168 258 178 274 C185 285 182 296 174 302 L226 302 C218 296 215 285 222 274 C232 258 218 246 218 222 Z" fill="url(#glassPedestal)" stroke="#6E8FA4" stroke-width="1.3"/>
+  <ellipse cx="200" cy="259" rx="22" ry="7" fill="#FFFFFF" fill-opacity="0.7" stroke="#8EABC0" stroke-width="1"/>
+  <!-- Serving platter body -->
+  <ellipse cx="200" cy="198" rx="132" ry="34" fill="url(#glassPlate)" stroke="#5E7E94" stroke-width="1.5"/>
+  <ellipse cx="200" cy="191" rx="124" ry="28" fill="#F8FCFE" fill-opacity="0.88" stroke="#8EABC0" stroke-width="1.1"/>
+  <!-- Diamond facet ribs -->
+  <g stroke="#7A9BB0" stroke-width="1" stroke-opacity="0.65">
+    <path d="M98 199 L115 217 L135 204 L156 225 L178 208 L200 229 L222 208 L244 225 L265 204 L285 217 L302 199"/>
+    <path d="M120 198 L142 220 M155 202 L176 226 M190 205 L200 228 M210 205 L200 228 M245 202 L224 226 M280 198 L258 220"/>
+  </g>
+  <!-- Upper glass dome cover -->
+  <path d="M98 188 C98 118 144 92 200 92 C256 92 302 118 302 188" fill="#FFFFFF" fill-opacity="0.28" stroke="#6E8FA4" stroke-width="1.4"/>
+  <path d="M120 176 C125 128 158 104 200 104" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-opacity="0.85"/>
+  <path d="M276 176 C272 136 248 114 220 106" stroke="#A6C8DA" stroke-width="2" stroke-linecap="round" stroke-opacity="0.55"/>
+  <!-- Finial knob -->
+  <ellipse cx="200" cy="91" rx="14" ry="5" fill="#C4DBE8" stroke="#6E8FA4" stroke-width="1.2"/>
+  <path d="M200 66 C210 66 216 76 210 86 L190 86 C184 76 190 66 200 66 Z" fill="url(#glassPedestal)" stroke="#5E7E94" stroke-width="1.4"/>
+  <path d="M196 71 L194 82" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <!-- Subtle crystal sparkle highlights -->
+  <path d="M126 119 L128 125 L134 127 L128 129 L126 135 L124 129 L118 127 L124 125 Z" fill="#FFFFFF" opacity="0.95"/>
+  <path d="M276 192 L277.5 196 L282 197.5 L277.5 199 L276 203 L274.5 199 L270 197.5 L274.5 196 Z" fill="#FFFFFF" opacity="0.9"/>
+</svg>
